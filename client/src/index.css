@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #f0f2f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: #111;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 20%);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #04c2c9;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #04c2c9;
+  bottom: -5px;
+  left: 0;
+  transition: width 0.3s;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* Page container */
+.page {
+  text-align: center;
+  padding: 100px 20px;
+  animation: fadeIn 1s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Headings */
+.page h1 {
+  font-size: 46px;
+  margin-bottom: 20px;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+/* Paragraphs */
+.page p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: #444;
+}
+
+/* Cards */
+.services-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 15%);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgb(0 0 0 / 25%);
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 17px;
+}
+
+/* Contact */
+.contact-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  margin: 25px auto;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 15%);
+}
